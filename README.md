@@ -24,7 +24,7 @@ Any Hunter controller with a **REM / SmartPort** terminal:
 |------|-------|
 | ESP32 DevKit v1 (ESP-WROOM-32) | ~$5, any 30-pin or 38-pin variant |
 | USB phone charger | Powers the ESP32 and provides galvanic isolation from Hunter's AC system |
-| 2× jumper wires (male-to-male) | Male end into Hunter screw terminals |
+| 2× jumper wires (male-to-female) | Male end into Hunter screw terminals |
 
 No resistors, level shifters, or additional components needed.
 
